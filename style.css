@@ -1,0 +1,23 @@
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20vw;
+
+    background-color: rgb(38, 38, 38);
+}
+
+#Heading h1 {
+    color: whitesmoke;
+}
+
+#Input {
+    scale: 2;
+}
+
+.Demo p {
+    font-size: 50px;
+    color: whitesmoke;
+}
