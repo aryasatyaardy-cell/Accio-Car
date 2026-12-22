@@ -3,9 +3,13 @@ body {
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    
+    background-color: rgb(38, 38, 38);
 
-    padding: 20vw;
+    height: 100vh;
+    width: 100vw;
 
+    overflow: hidden;
 }
 
 #Heading h1 {
@@ -16,7 +20,100 @@ body {
     scale: 2;
 }
 
-.Demo p {
+p {
     font-size: 50px;
     color: whitesmoke;
+    margin-left: 0;
+    margin-right: 0;
+
+    margin-top: 5px;
+    margin-bottom: 5px;
 }
+
+#RetroidOff {
+    background-color: red;
+    color: whitesmoke;
+    border-radius: 5px;
+    padding: 5px;
+    margin: 10px;
+}
+
+#RetroidOn {
+    background-color: greenyellow;
+    color: black;
+    border-radius: 5px;
+    padding: 5px;
+    margin: 10px;
+}
+
+#RetroidOff p,
+#RetroidOn p{
+    margin: 0;
+}
+
+
+/* REAL STYLINGGG */
+
+/* Arrows */
+
+.MovementButtons {
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+
+    width: 300px;
+    height: 300px;
+}
+
+.MovementButtons #Blank {
+    width: 100px;
+    height: 100px;
+
+    overflow: hidden;
+}
+
+.MovementButtons #Blank h1 {
+    opacity: 0%;
+} 
+
+.MovementButtons #Forward,
+.MovementButtons #Left,
+.MovementButtons #Right,
+.MovementButtons #Backward {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    width: 100px;
+    height: 100px;
+    border-radius: 20px;
+
+    background-color: #1c1c1c;
+    
+    transition: 0.2s;
+}
+
+.MovementButtons #Forward:hover,
+.MovementButtons #Left:hover,
+.MovementButtons #Right:hover,
+.MovementButtons #Backward:hover {
+    background-color: #000000;
+}
+
+.MovementButtons #Arrows {
+    transition: 0.2s;
+    scale: 3;
+    filter: brightness(0) saturate(100%) invert(100%) sepia(100%) saturate(7%) hue-rotate(149deg) brightness(106%) contrast(96%);
+}
+
+.MovementButtons #Forward:hover #Arrows,
+.MovementButtons #Left:hover #Arrows,
+.MovementButtons #Right:hover #Arrows,
+.MovementButtons #Backward:hover #Arrows {
+    scale: 3.5;
+}
+
+/* XYAB */
+

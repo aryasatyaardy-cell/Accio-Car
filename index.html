@@ -1,17 +1,20 @@
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 
     <link rel="stylesheet" href="style.css">
+
+
 </head>
 
 <body id="Body">
     <script src="code.js" async></script>
-    
-    <div id="Heading">
-        <h1>This is to test the buzzer</h1>
+
+    <div id="Heading"></div>
+    <h1>This is to test the buzzer</h1>
     </div>
 
     <div id="Button">
@@ -22,14 +25,64 @@
 
     <input id="Input" type="text" placeholder="Press">
 
-    <div class="Demo">
-        <p id="Demo">demo</p>
+
+    <p id="Demo">The button: </p>
+
+    <p id="RetroidConnected">Retroid not connected</p>
+
+    <div id="RetroidOff">
+        <p id="RetroidIndicator">Disconnected</p>
     </div>
 
-    
+
+    <div class="MovementButtons">
+        <!-- first layer -->
+
+        <span id="Blank">
+            <h1>n/a</h1>
+        </span>
+
+        <button id="Forward">
+            <img id="Arrows" src="Assets/Movement/Forward.svg" alt="Up">
+        </button>
+
+        <span id="Blank">
+            <h1>n/a</h1>
+        </span>
 
 
-    
+
+        <!-- second layer -->
+        <button id="Left">
+            <img id="Arrows" src="Assets/Movement/Left.svg" alt="Left">
+        </button>
+
+        <span id="Blank">
+            <h1>n/a</h1>
+        </span>
+
+        <button id="Right">
+            <img id="Arrows" src="Assets/Movement/Right.svg" alt="Right">
+        </button>
+
+
+
+        <!-- third layer -->
+        <span id="Blank">
+            <h1>n/a</h1>
+        </span>
+
+        <button id="Backward">
+            <img id="Arrows" src="Assets/Movement/Backward.svg" alt="Down">
+        </button>
+
+        <span id="Blank">
+            <h1>n/a</h1>
+        </span>
+    </div>
+
+
+
 </body>
 
 </html>
