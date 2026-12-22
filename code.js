@@ -1,21 +1,43 @@
-const Input = document.getElementById("Input");
+function JsUpdate() {
+  document.getElementById("JsUpdate").innerHTML = "Updatendwjad";
+}
 
-Input.addEventListener("keydown", function (event) {
-  document.getElementById("Demo").innerHTML = "The button: " + event.key;
+JsUpdate();
+
+// Force Fullscreen
+
+function ForceFullScreen() {
+  /* If fullscreen mode is available, show the element in fullscreen */
+  if (document.fullscreenEnabled) {
+    /* Show the element in fullscreen */
+    elem.requestFullscreen();
+  }
+}
+
+// Registring GamePad
+
+window.addEventListener("gamepadconnected", () => {
+  GamePadConnected();
+  GamePadIdentification();
 });
 
 
-window.addEventListener("gamepadconnected", (e) => {
-  document.getElementById("RetroidConnected").innerHTML = "Retroid is connected";
-
+function GamePadConnected() {
   document.getElementById("RetroidIndicator").innerHTML = "Connected";
-  document.getElementById("RetroidOff").setAttribute("id", "RetroidOn")
 
-  console.log(
-    "Gamepad connected at index %d: %s. %d buttons, %d axes.",
-    e.gamepad.index,
-    e.gamepad.id,
-    e.gamepad.buttons.length,
-    e.gamepad.axes.length,
-  );
-});
+  document.getElementById("RetroidOff").setAttribute("id", "RetroidOn");
+}
+
+function GamePadIdentification() {
+  const GpId = navigator.getGamepads()[0];
+  const IdNum = `Gamepad connected id = ${GpId.index}: ${GpId.id}`;
+  document.getElementById("GamePadId").innerHTML = IdNum;
+}
+
+// GamePad Button
+
+let Controller = navigator.getGamepads()[0];
+
+if (Controller.buttons[12].pressed) {
+  document.getElementById("Forward").setAttribute("id", "ForwardPressed");
+}
