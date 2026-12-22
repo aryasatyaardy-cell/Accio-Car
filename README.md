@@ -9,5 +9,8 @@ This is a gamepad buttons, and yes I did not use grid cus I cba to learn it and 
 ## Web configuration
 As I said before, this web-based controller is tailored to Retroid Pocket 5
 
-I made the body (which is like the whole website) to fit exactly to the retrorid's screen which is
-
+I made the body (which is like the whole website) to fit exactly to the retrorid's that you can see in [style.js] as follows
+```
+height: 1080px;
+    width: 1920px;
+```
