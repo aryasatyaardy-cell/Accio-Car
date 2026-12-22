@@ -5,3 +5,9 @@ This web is designed to be use with the Retroid Pocket 5, but you can use other 
 
 ## Movement Controller
 This is a gamepad buttons, and yes I did not use grid cus I cba to learn it and divs with flex wroks fine lol
+
+## Web configuration
+As I said before, this web-based controller is tailored to Retroid Pocket 5
+
+I made the body (which is like the whole website) to fit exactly to the retrorid's screen which is
+
