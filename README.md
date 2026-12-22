@@ -13,7 +13,11 @@ I made the body (which is like the whole website) to fit exactly to the retrorid
 
 ```
 body {
+    ...codes...
+    
     height: 1080px;
     width: 1920px;
+
+    ...codes...
 }
 ```
