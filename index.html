@@ -7,10 +7,21 @@
 
     <link rel="stylesheet" href="style.css">
 
+    <link rel="manifest" href="/manifest.json" />
+
 
 </head>
 
 <body id="Body">
+
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('sw.js');
+            });
+        }
+    </script>
+
     <video autoplay muted loop id="VideoBg">
         <source src="Assets/bg.mp4" type="video/mp4">
     </video>

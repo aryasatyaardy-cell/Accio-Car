@@ -261,6 +261,10 @@ p {
     height: 300px;
 }
 
+.ConnectionStatus {
+    overflow: hidden;
+}
+
 /* Arrows */
 
 .MovementButtons {
