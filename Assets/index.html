@@ -1,0 +1,250 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="style.css">
+
+
+</head>
+
+<body id="Body">
+    <script src="code.js" async></script>
+
+    <div id="Heading"></div>
+    <h1>This is to test the buzzer</h1>
+    </div>
+
+    <p id="RetroidConnected">Retroid not connected</p>
+
+    <div id="RetroidOff">
+        <p id="RetroidIndicator">Disconnected</p>
+    </div>
+
+
+    <div class="MovementButtons">
+        <!-- first layer -->
+
+        <span id="Blank">
+            <h1>n/a</h1>
+        </span>
+
+        <button id="Forward">
+            <img id="Arrows" src="Assets/Movement/Forward.svg" alt="Up">
+        </button>
+
+        <span id="Blank">
+            <h1>n/a</h1>
+        </span>
+
+
+
+        <!-- second layer -->
+        <button id="Left">
+            <img id="Arrows" src="Assets/Movement/Left.svg" alt="Left">
+        </button>
+
+        <span id="Blank">
+            <h1>n/a</h1>
+        </span>
+
+        <button id="Right">
+            <img id="Arrows" src="Assets/Movement/Right.svg" alt="Right">
+        </button>
+
+        <!-- third layer -->
+        <span id="Blank">
+            <h1>n/a</h1>
+        </span>
+
+        <button id="Backward">
+            <img id="Arrows" src="Assets/Movement/Backward.svg" alt="Down">
+        </button>
+
+        <span id="Blank">
+            <h1>n/a</h1>
+        </span>
+    </div>
+
+
+
+</body>
+
+</html>
+
+
+
+<script>
+const Input = document.getElementById("Input");
+
+Input.addEventListener("keydown", function (event) {
+  document.getElementById("Demo").innerHTML = "The button: " + event.key;
+});
+
+
+window.addEventListener("gamepadconnected", (e) => {
+  GamePadConnected();
+});
+
+
+function GamePadConnected() {
+  document.getElementById("RetroidConnected").innerHTML = "Retroid is connected";
+
+  document.getElementById("RetroidIndicator").innerHTML = "Connected";
+
+  document.getElementById("RetroidOff").setAttribute("id", "RetroidOn");
+}
+
+
+
+let Controller = navigator.getGamepads()[0];
+
+if (Controller.buttons[12].pressed) {
+  document.getElementById("Forward").setAttribute("id", "ForwardPressed");
+}
+</script>
+
+<style>
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+    background-color: rgb(38, 38, 38);
+
+    height: 100vh;
+    width: 100vw;
+
+    overflow: scroll;
+}
+
+#Heading h1 {
+    color: whitesmoke;
+}
+
+#Input {
+    scale: 2;
+}
+
+p {
+    font-size: 50px;
+    color: whitesmoke;
+    margin-left: 0;
+    margin-right: 0;
+
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+#RetroidOff {
+    background-color: red;
+    color: whitesmoke;
+    border-radius: 5px;
+    padding: 5px;
+    margin: 10px;
+}
+
+#RetroidOn {
+    background-color: greenyellow;
+    color: black;
+    border-radius: 5px;
+    padding: 5px;
+    margin: 10px;
+}
+
+#RetroidOff p,
+#RetroidOn p{
+    margin: 0;
+}
+
+
+/* REAL STYLINGGG */
+
+/* Arrows */
+
+.MovementButtons {
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+
+    width: 300px;
+    height: 300px;
+}
+
+.MovementButtons #Blank {
+    width: 100px;
+    height: 100px;
+
+    overflow: hidden;
+}
+
+.MovementButtons #Blank h1 {
+    opacity: 0%;
+} 
+
+.MovementButtons #Forward,
+.MovementButtons #Left,
+.MovementButtons #Right,
+.MovementButtons #Backward {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    width: 100px;
+    height: 100px;
+    border-radius: 20px;
+
+    background-color: #1c1c1c;
+    
+    transition: 0.2s;
+}
+
+.MovementButtons #ForwardPressed,
+.MovementButtons #LeftPressed,
+.MovementButtons #RightPressed,
+.MovementButtons #BackwardPressed {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    width: 100px;
+    height: 100px;
+    border-radius: 20px;
+
+    background-color: red;
+    
+    transition: 0.2s;
+}
+
+.MovementButtons #Forward:hover,
+.MovementButtons #Left:hover,
+.MovementButtons #Right:hover,
+.MovementButtons #Backward:hover {
+    background-color: #000000;
+}
+
+.MovementButtons #Arrows {
+    transition: 0.2s;
+    scale: 3;
+    filter: brightness(0) saturate(100%) invert(100%) sepia(100%) saturate(7%) hue-rotate(149deg) brightness(106%) contrast(96%);
+}
+
+.MovementButtons #Forward:hover #Arrows,
+.MovementButtons #Left:hover #Arrows,
+.MovementButtons #Right:hover #Arrows,
+.MovementButtons #Backward:hover #Arrows {
+    scale: 3.5;
+}
+
+/* XYAB */
+
+
+
+</style>
+
