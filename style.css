@@ -3,13 +3,15 @@ body {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    
+
     background-color: rgb(38, 38, 38);
+
+    padding: 0;
 
     /* height: 1080px; */
     width: 1920px;
 
-    /* overflow: scroll; */
+    overflow: scroll;
 }
 
 #Heading h1 {
@@ -47,7 +49,7 @@ p {
 }
 
 #RetroidOff p,
-#RetroidOn p{
+#RetroidOn p {
     margin: 0;
 }
 
@@ -56,16 +58,143 @@ p {
 
 /* Fullscreen */
 
+.FakeCameraView {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: red;
+
+    width: inherit;
+    height: fit-content;
+
+}
+
+/* Camera config */
+
 .CameraView {
     position: relative;
+
+    width: 1386.67px;
+    height: 780px;
 
     display: flex;
     flex-direction: row;
 
-    width: inherit;
-
     background-color: cyan;
+}
 
+.SecCam #SecCamView,
+.SecCam #EnlargeSecShown,
+.SecCam #ShrinkSecHidden,
+.SecCam #EnlargeSecHidden,
+.SecCam #ShrinkSecShown,
+.SecCam img,
+.SecCam button {
+    transition: 0.2s;
+}
+
+.MainCam,
+.SecCam {
+    position: absolute;
+
+    width: fit-content;
+    height: fit-content;
+}
+
+.MainCam img,
+.SecCam img {
+    border-radius: 10px;
+}
+
+.MainCam {
+    margin: auto;
+}
+
+.MainCam img {
+    width: 1386.67px;
+    height: 780px;
+
+    aspect-ratio: 16/9;
+    object-fit: cover;
+}
+
+.SecCam {
+    display: flex;
+    flex-direction: column;
+}
+
+.SecCam #EnlargeSecShown {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+
+    visibility: visible;
+
+    border-radius: 10px;
+
+    width: 250px;
+    height: 50px;
+    padding: 0;
+
+    background-color: #1c1c1c;
+}
+
+.SecCam #ShrinkSecHidden {
+    visibility: hidden;
+    display: none;
+}
+
+.SecCam #EnlargeSecHidden {
+    visibility: hidden;
+    display: none;
+}
+
+.SecCam #ShrinkSecShown {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+
+    visibility: visible;
+
+    border-radius: 10px;
+
+    width: 500px;
+    height: 50px;
+    padding: 0;
+
+    background-color: #1c1c1c;
+}
+
+.SecCam h1 {
+    font-size: 20px;
+
+    margin: 5px;
+
+    align-self: center;
+    color: aliceblue;
+}
+
+.SecCam #Enlarge {
+    width: 30px;
+
+    margin: 0;
+}
+
+.SecCam #SecCamView {
+    width: 250px;
+    height: auto;
+
+    aspect-ratio: 1/1;
+    object-fit: cover;
+}
+
+.SecCam #SecCamViewEnlarged {
+    width: 500px;
+    height: auto;
+
+    aspect-ratio: 1/1;
+    object-fit: cover;
 }
 
 
@@ -95,7 +224,7 @@ p {
 
 .MovementButtons #Blank h1 {
     opacity: 0%;
-} 
+}
 
 .MovementButtons #Forward,
 .MovementButtons #Left,
@@ -104,13 +233,13 @@ p {
     display: flex;
     justify-content: center;
     align-items: center;
-    
+
     width: 100px;
     height: 100px;
     border-radius: 20px;
 
     background-color: #1c1c1c;
-    
+
     transition: 0.2s;
 }
 
@@ -121,13 +250,13 @@ p {
     display: flex;
     justify-content: center;
     align-items: center;
-    
+
     width: 100px;
     height: 100px;
     border-radius: 20px;
 
     background-color: red;
-    
+
     transition: 0.2s;
 }
 
@@ -152,4 +281,3 @@ p {
 }
 
 /* XYAB */
-

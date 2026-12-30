@@ -13,14 +13,26 @@
 <body id="Body">
     <script src="code.js" defer></script>
 
-    <div class="CameraView">
+    <div class="FakeCameraView">
 
-        <div class="MainCam">
-            <img src="Assets/view.jpg" alt="MainCam">
-        </div>
+        <div class="CameraView">
+            <div class="MainCam">
+                <img src="Assets/view.jpg" alt="MainCam">
+            </div>
 
-        <div class="SecCam">
-            <img src="Assets/view.jpg" alt="MainCam">
+            <div class="SecCam">
+                <img id="SecCamView" src="Assets/view.jpg" alt="MainCam">
+               
+                <button id="EnlargeSecShown">
+                    <img id="Enlarge" src="Assets/Enlarge.svg" alt="Enlarge">
+                    <h1>Enlarge Cam</h1>
+                </button>
+
+                <button id="ShrinkSecHidden">
+                    <img id="Enlarge" src="Assets/Shrink.svg" alt="Enlarge">
+                    <h1>Shrink Cam</h1>
+                </button>
+            </div>
         </div>
 
     </div>

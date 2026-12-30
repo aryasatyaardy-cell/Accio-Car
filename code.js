@@ -4,14 +4,32 @@ function JsUpdate() {
 
 JsUpdate();
 
-// Force Fullscreen
+// Enlarge Cam
 
-function ForceFullScreen() {
-  /* If fullscreen mode is available, show the element in fullscreen */
-  if (document.fullscreenEnabled) {
-    /* Show the element in fullscreen */
-    elem.requestFullscreen();
-  }
+const EnlargeButton = document.getElementById("EnlargeSecShown");
+
+EnlargeButton.addEventListener("click", () => {
+  EnlargeSecCam();
+});
+
+function EnlargeSecCam() {
+  document.getElementById("SecCamView").setAttribute("id", "SecCamViewEnlarged");
+  document.getElementById("EnlargeSecShown").setAttribute("id", "EnlargeSecHidden");
+  document.getElementById("ShrinkSecHidden").setAttribute("id", "ShrinkSecShown");
+}
+
+// Shrink Cam
+
+const ShrinkButton = document.getElementById("ShrinkSecHidden");
+
+ShrinkButton.addEventListener("click", () => {
+  ShrinkCam();
+});
+
+function ShrinkCam() {
+  document.getElementById("SecCamViewEnlarged").setAttribute("id", "SecCamView");
+  document.getElementById("EnlargeSecHidden").setAttribute("id", "EnlargeSecShown");
+  document.getElementById("ShrinkSecShown").setAttribute("id", "ShrinkSecHidden");
 }
 
 // Registring GamePad
