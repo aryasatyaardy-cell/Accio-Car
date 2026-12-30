@@ -11,6 +11,10 @@
 </head>
 
 <body id="Body">
+    <video autoplay muted loop id="VideoBg">
+        <source src="Assets/bg.mp4" type="video/mp4">
+    </video>
+
     <script src="code.js" defer></script>
 
     <div class="FakeCameraView">
@@ -22,7 +26,7 @@
 
             <div class="SecCam">
                 <img id="SecCamView" src="Assets/view.jpg" alt="MainCam">
-               
+
                 <button id="EnlargeSecShown">
                     <img id="Enlarge" src="Assets/Enlarge.svg" alt="Enlarge">
                     <h1>Enlarge Cam</h1>
@@ -44,104 +48,106 @@
 
 
 
-    <div class="ControlPanel">
+    <div class="FakeControlPanel">
 
-        <div class="MovementButtons">
-            <!-- first layer -->
+        <div class="ControlPanel">
+            <div class="MovementButtons">
+                <!-- first layer -->
 
-            <span id="Blank">
-                <h1>n/a</h1>
-            </span>
+                <span id="Blank">
+                    <h1>n/a</h1>
+                </span>
 
-            <button id="Forward">
-                <img id="Arrows" src="Assets/Movement/Forward.svg" alt="Up">
-            </button>
+                <button id="Forward">
+                    <img id="Arrows" src="Assets/Movement/Forward.svg" alt="Up">
+                </button>
 
-            <span id="Blank">
-                <h1>n/a</h1>
-            </span>
+                <span id="Blank">
+                    <h1>n/a</h1>
+                </span>
 
 
 
-            <!-- second layer -->
-            <button id="Left">
-                <img id="Arrows" src="Assets/Movement/Left.svg" alt="Left">
-            </button>
+                <!-- second layer -->
+                <button id="Left">
+                    <img id="Arrows" src="Assets/Movement/Left.svg" alt="Left">
+                </button>
 
-            <span id="Blank">
-                <h1>n/a</h1>
-            </span>
+                <span id="Blank">
+                    <h1>n/a</h1>
+                </span>
 
-            <button id="Right">
-                <img id="Arrows" src="Assets/Movement/Right.svg" alt="Right">
-            </button>
+                <button id="Right">
+                    <img id="Arrows" src="Assets/Movement/Right.svg" alt="Right">
+                </button>
 
-            <!-- third layer -->
-            <span id="Blank">
-                <h1>n/a</h1>
-            </span>
+                <!-- third layer -->
+                <span id="Blank">
+                    <h1>n/a</h1>
+                </span>
 
-            <button id="Backward">
-                <img id="Arrows" src="Assets/Movement/Backward.svg" alt="Down">
-            </button>
+                <button id="Backward">
+                    <img id="Arrows" src="Assets/Movement/Backward.svg" alt="Down">
+                </button>
 
-            <span id="Blank">
-                <h1>n/a</h1>
-            </span>
-        </div>
-
-        <div class="ConnectionStatus">
-            <p id="JsUpdate">if you see this, js is not loaded</p>
-
-            <p id="GamePadId">Gamepad is</p>
-
-            <div id="RetroidOff">
-                <p id="RetroidIndicator">Disconnected</p>
+                <span id="Blank">
+                    <h1>n/a</h1>
+                </span>
             </div>
-        </div>
 
-        <div class="MovementButtons">
-            <!-- first layer -->
+            <div class="ConnectionStatus">
+                <p id="JsUpdate">if you see this, js is not loaded</p>
 
-            <span id="Blank">
-                <h1>n/a</h1>
-            </span>
+                <p id="GamePadId">Gamepad is</p>
 
-            <button id="Forward">
-                <img id="Arrows" src="Assets/Movement/Forward.svg" alt="Up">
-            </button>
+                <div id="RetroidOff">
+                    <p id="RetroidIndicator">Disconnected</p>
+                </div>
+            </div>
 
-            <span id="Blank">
-                <h1>n/a</h1>
-            </span>
+            <div class="MovementButtons">
+                <!-- first layer -->
+
+                <span id="Blank">
+                    <h1>n/a</h1>
+                </span>
+
+                <button id="Forward">
+                    <img id="Arrows" src="Assets/Movement/Forward.svg" alt="Up">
+                </button>
+
+                <span id="Blank">
+                    <h1>n/a</h1>
+                </span>
 
 
 
-            <!-- second layer -->
-            <button id="Left">
-                <img id="Arrows" src="Assets/Movement/Left.svg" alt="Left">
-            </button>
+                <!-- second layer -->
+                <button id="Left">
+                    <img id="Arrows" src="Assets/Movement/Left.svg" alt="Left">
+                </button>
 
-            <span id="Blank">
-                <h1>n/a</h1>
-            </span>
+                <span id="Blank">
+                    <h1>n/a</h1>
+                </span>
 
-            <button id="Right">
-                <img id="Arrows" src="Assets/Movement/Right.svg" alt="Right">
-            </button>
+                <button id="Right">
+                    <img id="Arrows" src="Assets/Movement/Right.svg" alt="Right">
+                </button>
 
-            <!-- third layer -->
-            <span id="Blank">
-                <h1>n/a</h1>
-            </span>
+                <!-- third layer -->
+                <span id="Blank">
+                    <h1>n/a</h1>
+                </span>
 
-            <button id="Backward">
-                <img id="Arrows" src="Assets/Movement/Backward.svg" alt="Down">
-            </button>
+                <button id="Backward">
+                    <img id="Arrows" src="Assets/Movement/Backward.svg" alt="Down">
+                </button>
 
-            <span id="Blank">
-                <h1>n/a</h1>
-            </span>
+                <span id="Blank">
+                    <h1>n/a</h1>
+                </span>
+            </div>
         </div>
 
     </div>

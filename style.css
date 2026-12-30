@@ -1,3 +1,9 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
 body {
     display: flex;
     flex-direction: column;
@@ -8,10 +14,22 @@ body {
 
     padding: 0;
 
-    /* height: 1080px; */
+    height: 1080px;
     width: 1920px;
 
-    overflow: scroll;
+    overflow: hidden;
+}
+
+#VideoBg {
+  position: fixed;
+  inset: 0;
+  width: inherit;
+  height: inherit;
+  min-width: 100%;
+  min-height: 100%;
+  object-fit: cover;
+  object-position: center;
+  z-index: -1;
 }
 
 #Heading h1 {
@@ -76,7 +94,7 @@ p {
     position: relative;
 
     width: 1386.67px;
-    height: 780px;
+    height: 750px;
 
     display: flex;
     flex-direction: row;
@@ -109,13 +127,13 @@ p {
 
 .MainCam img {
     width: 1386.67px;
-    height: 780px;
+    height: 750px;
 
     aspect-ratio: 16/9;
     object-fit: cover;
 
     box-sizing: border-box;
-    border: solid 3px #1c1c1c;
+    border: solid 3px #e6e6e6;
 }
 
 .SecCam {
@@ -223,9 +241,24 @@ p {
     cursor: pointer;
 }
 
+/* Control panel */
+
+.FakeControlPanel {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    height: 330px;
+    width: inherit;
+}
 
 .ControlPanel {
-    width: inherit;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+    width: 1386.67px;
+    height: 300px;
 }
 
 /* Arrows */
