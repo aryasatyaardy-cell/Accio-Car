@@ -63,7 +63,7 @@ p {
     align-items: center;
     justify-content: center;
 
-    background-color: red;
+    /* background-color: red; */
 
     width: inherit;
     height: fit-content;
@@ -80,17 +80,13 @@ p {
 
     display: flex;
     flex-direction: row;
-
-    background-color: cyan;
+/* 
+    background-color: cyan; */
 }
 
-.SecCam #SecCamView,
-.SecCam #EnlargeSecShown,
-.SecCam #ShrinkSecHidden,
-.SecCam #EnlargeSecHidden,
-.SecCam #ShrinkSecShown,
 .SecCam img,
-.SecCam button {
+.SecCam button,
+.SecCam h1 {
     transition: 0.2s;
 }
 
@@ -117,11 +113,16 @@ p {
 
     aspect-ratio: 16/9;
     object-fit: cover;
+
+    box-sizing: border-box;
+    border: solid 3px #1c1c1c;
 }
 
 .SecCam {
     display: flex;
     flex-direction: column;
+
+    margin: 10px;
 }
 
 .SecCam #EnlargeSecShown {
@@ -137,15 +138,27 @@ p {
     height: 50px;
     padding: 0;
 
-    background-color: #1c1c1c;
+    background-color: #1c1c1c90;
+
+    box-sizing: border-box;
+    border: solid 3px #1c1c1c90;
+}
+
+.SecCam #EnlargeSecShown img,
+.SecCam #EnlargeSecShown h1 {
+    opacity: 100%;
 }
 
 .SecCam #ShrinkSecHidden {
+    width: 100px;
+
     visibility: hidden;
     display: none;
 }
 
 .SecCam #EnlargeSecHidden {
+    width: 100px;
+
     visibility: hidden;
     display: none;
 }
@@ -163,7 +176,10 @@ p {
     height: 50px;
     padding: 0;
 
-    background-color: #1c1c1c;
+    background-color: #1c1c1c90;
+
+    box-sizing: border-box;
+    border: solid 3px #1c1c1c90;
 }
 
 .SecCam h1 {
@@ -187,6 +203,9 @@ p {
 
     aspect-ratio: 1/1;
     object-fit: cover;
+
+    box-sizing: border-box;
+    border: solid 3px #1c1c1c;
 }
 
 .SecCam #SecCamViewEnlarged {
@@ -195,6 +214,13 @@ p {
 
     aspect-ratio: 1/1;
     object-fit: cover;
+
+    box-sizing: border-box;
+    border: solid 4px #1c1c1c;
+}
+
+.SecCam button:hover {
+    cursor: pointer;
 }
 
 
