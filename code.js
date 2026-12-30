@@ -1,5 +1,5 @@
 function JsUpdate() {
-  document.getElementById("JsUpdate").innerHTML = "HEHEHHE";
+  document.getElementById("JsUpdate").innerHTML = "fah";
 }
 
 JsUpdate();
