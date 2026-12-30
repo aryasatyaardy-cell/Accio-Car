@@ -56,12 +56,16 @@ p {
 
 /* Fullscreen */
 
-#FullScreen {
-    margin: 20px;
-    height: 100px;
-    width: max-content;
+.CameraView {
+    position: relative;
 
-    font-size: 80px;
+    display: flex;
+    flex-direction: row;
+
+    width: inherit;
+
+    background-color: cyan;
+
 }
 
 
