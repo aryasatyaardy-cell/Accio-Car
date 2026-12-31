@@ -48,7 +48,7 @@ function GamePadConnected() {
 
 function GamePadIdentification() {
   const GpId = navigator.getGamepads()[0];
-  const IdNum = `Gamepad connected id = ${GpId.index}:`;
+  const IdNum = `${GpId.index}:`;
   document.getElementById("GamePadId").innerHTML = IdNum;
 }
 
