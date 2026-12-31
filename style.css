@@ -119,7 +119,7 @@ p {
     object-fit: cover;
 
     box-sizing: border-box;
-    border: solid 2px rgba(245, 245, 245, 0.9);
+    border: solid 2px whitesmoke;
 }
 
 .SecCam {
@@ -145,14 +145,22 @@ p {
     background-color: #1c1c1c90;
 
     box-sizing: border-box;
-    border: solid 2px rgba(245, 245, 245, 0.8);
+    border: solid 2px whitesmoke;
 }
 
 .SecCam #EnlargeSecShown img,
 .SecCam #EnlargeSecShown h1 {
-    opacity: 100%;
     font-family: "Silkscreen", sans-serif;
     font-weight: 100;
+    font-size: 20px;
+}
+
+.SecCam #ShrinkSecShown img,
+.SecCam #ShrinkSecShown h1 {
+    font-family: "Silkscreen", sans-serif;
+    font-weight: 100;
+    font-size: 25px;
+
 }
 
 .SecCam #ShrinkSecHidden {
@@ -160,6 +168,8 @@ p {
 
     visibility: hidden;
     display: none;
+
+    margin-top: 10px;
 }
 
 .SecCam #EnlargeSecHidden {
@@ -185,7 +195,10 @@ p {
     background-color: #1c1c1c90;
 
     box-sizing: border-box;
-    border: solid 3px #1c1c1c90;
+    border: solid 2px whitesmoke;
+
+    font-family: "Silkscreen", sans-serif;
+    font-weight: 100;
 }
 
 .SecCam h1 {
@@ -211,7 +224,7 @@ p {
     object-fit: cover;
 
     box-sizing: border-box;
-    border: solid 3px #1c1c1c;
+    border: solid 2px whitesmoke;
 }
 
 .SecCam #SecCamViewEnlarged {
@@ -222,7 +235,7 @@ p {
     object-fit: cover;
 
     box-sizing: border-box;
-    border: solid 4px #1c1c1c;
+    border: solid 2px whitesmoke;
 }
 
 .SecCam button:hover {
