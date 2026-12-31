@@ -9,6 +9,9 @@
 
     <link rel="manifest" href="manifest.json" />
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
 
 </head>
 
@@ -106,15 +109,40 @@
                 </span>
             </div>
 
-            <div class="ConnectionStatus">
-                <p id="JsUpdate">if you see this, js is not loaded</p>
 
-                <p id="GamePadId">Gamepad is</p>
 
+
+
+
+            <div class="FakeConnectionStatus">
+
+                <div class="JsStatus">
+                    <p id="JsUpdate">script.js not loaded</p>
+                </div>
+
+                <div class="GamePadIdentifier">
+                    <p id="GamePad">Gamepad:</p>
+                    <p id="GamePadId">disconnected</p>
+                </div>
+
+                <div class="ButtonPressed">
+                    <p id="ButtonPressed">Button pressed: </p>
+                </div>
+
+                <div class="ConnectionStatus">
                 <div id="RetroidOff">
                     <p id="RetroidIndicator">Disconnected</p>
                 </div>
+                </div>
+
+
             </div>
+
+
+
+
+
+
 
             <div class="MovementButtons">
                 <!-- first layer -->

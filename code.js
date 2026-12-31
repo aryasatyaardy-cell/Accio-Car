@@ -1,5 +1,5 @@
 function JsUpdate() {
-  document.getElementById("JsUpdate").innerHTML = "fahsa";
+  document.getElementById("JsUpdate").innerHTML = "script.js loaded succesfully";
 }
 
 JsUpdate();
