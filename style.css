@@ -7,14 +7,14 @@
 body {
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    justify-content: space-evenly;
     align-items: center;
 
-    background-color: rgb(38, 38, 38);
+    /* background-color: rgb(38, 38, 38); */
 
     padding: 0;
 
-    height: 1080px;
+    height: 1030px;
     width: 1920px;
 
     overflow: hidden;
@@ -72,7 +72,6 @@ p {
 
     width: inherit;
     height: fit-content;
-
 }
 
 /* Camera config */
@@ -81,7 +80,7 @@ p {
     position: relative;
 
     width: 1386.67px;
-    height: 750px;
+    height: 720px;
 
     display: flex;
     flex-direction: row;
@@ -114,13 +113,13 @@ p {
 
 .MainCam img {
     width: 1386.67px;
-    height: 750px;
+    height: 720px;
 
     aspect-ratio: 16/9;
     object-fit: cover;
 
     box-sizing: border-box;
-    border: solid 3px #e6e6e6;
+    border: solid 2px rgba(245, 245, 245, 0.9);
 }
 
 .SecCam {
@@ -146,7 +145,7 @@ p {
     background-color: #1c1c1c90;
 
     box-sizing: border-box;
-    border: solid 3px #1c1c1c90;
+    border: solid 2px rgba(245, 245, 245, 0.8);
 }
 
 .SecCam #EnlargeSecShown img,
@@ -234,11 +233,18 @@ p {
 
 .FakeControlPanel {
     display: flex;
+    flex-direction: row;
     justify-content: center;
     align-items: center;
 
-    height: 330px;
+    height: 270px;
+
     width: inherit;
+}
+
+.FakeControlPanel .ControlPanel {
+    width: 1386.67;
+    margin-top: 20px;
 }
 
 .ControlPanel {
@@ -256,7 +262,8 @@ p {
     justify-content: space-evenly;
     align-items: center;
 
-    width: 700px;
+    width: 800px;
+    height: 270px;
     overflow: hidden;
 
     background-color: #1c1c1c80;
@@ -268,6 +275,8 @@ p {
 
     border: solid 2px whitesmoke;
     border-radius: 5px;
+
+    margin: auto;
 }
 
 
@@ -345,13 +354,25 @@ p {
     flex-direction: row;
     flex-wrap: wrap;
 
-    width: 300px;
-    height: 300px;
+    width: 270px;
+    height: 270px;
+
+    margin: auto;
+
+    background-color: #1c1c1c80;
+
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-right: 8px;
+    padding-left: 8px;
+
+    border: solid 2px whitesmoke;
+    border-radius: 135px;
 }
 
 .MovementButtons #Blank {
-    width: 100px;
-    height: 100px;
+    width: 70px;
+    height: 70px;
 
     overflow: hidden;
 }
@@ -368,13 +389,19 @@ p {
     justify-content: center;
     align-items: center;
 
-    width: 100px;
-    height: 100px;
+    width: 70px;
+    height: 70px;
     border-radius: 20px;
 
     background-color: #1c1c1c;
 
     transition: 0.2s;
+}
+
+.MovementButtons img {
+    height: 40px;
+    width: auto;
+    aspect-ratio: 1/1;
 }
 
 .MovementButtons #ForwardPressed,
@@ -385,11 +412,9 @@ p {
     justify-content: center;
     align-items: center;
 
-    width: 100px;
-    height: 100px;
+    width: 70px;
+    height: 70px;
     border-radius: 20px;
-
-    background-color: red;
 
     transition: 0.2s;
 }
