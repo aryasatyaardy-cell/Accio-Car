@@ -1,5 +1,5 @@
 function JsUpdate() {
-  document.getElementById("JsUpdate").innerHTML = "fah";
+  document.getElementById("JsUpdate").innerHTML = "fahsa";
 }
 
 JsUpdate();
@@ -48,7 +48,7 @@ function GamePadConnected() {
 
 function GamePadIdentification() {
   const GpId = navigator.getGamepads()[0];
-  const IdNum = `Gamepad connected id = ${GpId.index}: ${GpId.id}`;
+  const IdNum = `Gamepad connected id = ${GpId.index}:`;
   document.getElementById("GamePadId").innerHTML = IdNum;
 }
 
