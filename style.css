@@ -277,7 +277,6 @@ p {
 
     width: 800px;
     height: 270px;
-    overflow: hidden;
 
     background-color: #1c1c1c80;
 
@@ -310,8 +309,7 @@ p {
     justify-content: space-between;
 }
 
-.FakeConnectionStatus .GamePadIdentifier #GamePad,
-.FakeConnectionStatus .GamePadIdentifier #GamePadId {
+.FakeConnectionStatus .GamePadIdentifier #GamePad {
     display: flex;
     justify-content: center;
     align-content: center;
@@ -324,9 +322,18 @@ p {
 }
 
 .FakeConnectionStatus .GamePadIdentifier #GamePadId {
-    width: fit-content;
+    width: 550px;
 
     font-size: 30px;
+    margin-left: 10px;
+
+    overflow: -moz-hidden-unscrollable;
+    background-color: red;
+}
+
+.FakeConnectionStatus .GamePadIdentifier p {
+    text-align: start;
+    margin-left: 0;
 }
 
 .FakeConnectionStatus .JsStatus {
