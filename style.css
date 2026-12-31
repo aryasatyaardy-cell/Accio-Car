@@ -14,7 +14,7 @@ body {
 
     padding: 0;
 
-    height: 1030px;
+    height: 1000px;
     width: 1920px;
 
     overflow: hidden;
@@ -113,7 +113,7 @@ p {
 
 .MainCam img {
     width: 1386.67px;
-    height: 720px;
+    height: 700px;
 
     aspect-ratio: 16/9;
     object-fit: cover;
