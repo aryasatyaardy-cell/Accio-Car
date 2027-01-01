@@ -17,7 +17,6 @@ body {
     height: 950px;
     width: 1920px;
 
-    overflow: hidden;
 
     font-family: "Silkscreen", sans-serif;
     font-style: normal;
@@ -246,18 +245,22 @@ p {
 
 .FakeControlPanel {
     display: flex;
-    flex-direction: row;
-    justify-content: center;
+    flex-direction: column;
     align-items: center;
 
-    height: 200px;
+    /* overflow: hidden; */
+
+    height: 250px;
 
     width: inherit;
+
+    margin-top: 10px;
+
+    /* background-color: red; */
 }
 
 .FakeControlPanel .ControlPanel {
-    width: 1386.67;
-    margin-top: 20px;
+    width: 1386.67px;
 }
 
 .ControlPanel {
@@ -266,29 +269,27 @@ p {
     justify-content: space-between;
 
     width: 1386.67px;
-    height: 200px;
+    height: 180px;
 }
 
 .FakeConnectionStatus {
     display: flex;
     flex-direction: column;
-    justify-content: space-evenly;
+    justify-content: center;
     align-items: center;
 
-    width: 800px;
-    height: 270px;
+    /* overflow: hidden; */
+
+    width: 850px;
+    height: 240px;
 
     background-color: #1c1c1c80;
 
-    padding-top: 5px;
-    padding-bottom: 5px;
-    padding-right: 8px;
-    padding-left: 8px;
-
     border: solid 2px whitesmoke;
-    border-radius: 5px;
 
-    margin: auto;
+
+
+    border-radius: 5px;
 }
 
 
@@ -370,32 +371,51 @@ p {
 
 .FakeConnectionStatus .JsStatus {
     display: flex;
-    justify-content: center;
+    align-items: center;
+    justify-content: space-evenly;
 }
 
 .FakeConnectionStatus .JsStatus p {
     font-size: 20px;
 }
 
-.FakeConnectionStatus p {
-    font-size: 50px;
-}
-
 #RetroidOff {
-    background-color: red;
+    background-color: #9B1B30;
     color: whitesmoke;
-    border-radius: 5px;
+    border-radius: 2px;
+
+    width: fit-content;
+    height: fit-content;
+
     padding: 5px;
     margin: 10px;
 }
 
 #RetroidOn {
-    background-color: greenyellow;
+    background-color: #1B3A57;
     color: black;
-    border-radius: 5px;
+    border-radius: 2px;
     padding: 5px;
     margin: 10px;
+
+    width: fit-content;
+    height: fit-content;
 }
+
+
+
+.FakeConnectionStatus p {
+    font-size: 50px;
+}
+
+.ConnectionStatus {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 600px;
+}
+
 
 /* Arrows */
 
@@ -406,8 +426,8 @@ p {
     flex-direction: row;
     flex-wrap: wrap;
 
-    width: 270px;
-    height: 270px;
+    width: 240px;
+    height: 240px;
 
     margin: auto;
 
@@ -418,15 +438,15 @@ p {
     padding-right: 8px;
     padding-left: 8px;
 
-    border: solid 2px whitesmoke;
-    border-radius: 135px;
+    border: solid 2.5px whitesmoke;
+    border-radius: 120px;
 }
 
 .MovementButtons #Blank {
     width: 70px;
     height: 70px;
 
-    overflow: hidden;
+    /* overflow: hidden; */
 }
 
 .MovementButtons #Blank h1 {

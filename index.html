@@ -10,8 +10,8 @@
     <link rel="manifest" href="manifest.json" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
 
 </head>
 
@@ -24,7 +24,7 @@
             });
         }
     </script>
-    
+
 
     <video autoplay muted loop id="VideoBg">
         <source src="Assets/bg.mp4" type="video/mp4">
@@ -122,11 +122,15 @@
 
                 <div class="JsStatus">
                     <p id="JsUpdate">script.js not loaded</p>
+
+                    <div id="RetroidOff">
+                        <p id="RetroidIndicator">Disconnected</p>
+                    </div>
                 </div>
 
                 <div class="GamePadIdentifier">
                     <p id="GamePad">Gamepad:</p>
-                    <p id="GamePadId">DisconnectedDisconnectedDisconnectedDisconnected</p>
+                    <p id="GamePadId">No gamepad connected</p>
                 </div>
 
                 <div class="ButtonPressed">
@@ -134,9 +138,7 @@
                 </div>
 
                 <div class="ConnectionStatus">
-                <div id="RetroidOff">
-                    <p id="RetroidIndicator">Disconnected</p>
-                </div>
+                    
                 </div>
 
 
