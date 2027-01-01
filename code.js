@@ -54,8 +54,29 @@ function GamePadIdentification() {
 
 // GamePad Button
 
-let Controller = navigator.getGamepads()[0];
+function GamePadAnalogLeft() {
+  const GpId = navigator.getGamepads()[0];
 
-if (Controller.buttons[12].pressed) {
+  if (GpId.buttons[0].value > 0) {
+    document.getElementById("ButtonPressed").innerHTML = "A";
+  }
+}
+
+
+const ForwardButton = document.getElementById("Arrows");
+
+ForwardButton.addEventListener("pointerdown", () => {
+  ArrowButtonPressed();
+});
+
+function ArrowButtonPressed() {
   document.getElementById("Forward").setAttribute("id", "ForwardPressed");
+}
+
+ForwardButton.addEventListener("pointerup", () => {
+  ArrowButtonReleased();
+});
+
+function ArrowButtonReleased() {
+  document.getElementById("ForwardPressed").setAttribute("id", "Forward");
 }

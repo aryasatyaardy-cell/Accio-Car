@@ -419,7 +419,8 @@ p {
 
 /* Arrows */
 
-.MovementButtons {
+.MovementButtonsLeft,
+.MovementButtonsRight {
     display: flex;
     justify-content: center;
     align-content: center;
@@ -442,21 +443,27 @@ p {
     border-radius: 120px;
 }
 
-.MovementButtons #Blank {
+.MovementButtonsLeft #Blank,
+.MovementButtonsRight #Blank {
     width: 70px;
     height: 70px;
 
     /* overflow: hidden; */
 }
 
-.MovementButtons #Blank h1 {
+.MovementButtonsLeft  #Blank h1,
+.MovementButtonsRight #Blank h1 {
     opacity: 0%;
 }
 
-.MovementButtons #Forward,
-.MovementButtons #Left,
-.MovementButtons #Right,
-.MovementButtons #Backward {
+.MovementButtonsLeft #Forward,
+.MovementButtonsRight #Forward,
+.MovementButtonsLeft #Left,
+.MovementButtonsRight #Left,
+.MovementButtonsLeft #Right,
+.MovementButtonsRight #Right,
+.MovementButtonsLeft #Backward,
+.MovementButtonsRight #Backward {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -470,16 +477,14 @@ p {
     transition: 0.2s;
 }
 
-.MovementButtons img {
-    height: 40px;
-    width: auto;
-    aspect-ratio: 1/1;
-}
-
-.MovementButtons #ForwardPressed,
-.MovementButtons #LeftPressed,
-.MovementButtons #RightPressed,
-.MovementButtons #BackwardPressed {
+.MovementButtonsLeft #ForwardPressed,
+.MovementButtonsRight #ForwardPressed,
+.MovementButtonsLeft #LeftPressed,
+.MovementButtonsRight #LeftPressed,
+.MovementButtonsLeft #RightPressed,
+.MovementButtonsRight #RightPressed,
+.MovementButtonsLeft #BackwardPressed,
+.MovementButtonsRight #BackwardPressed {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -488,26 +493,46 @@ p {
     height: 70px;
     border-radius: 20px;
 
+    background-color: #1B3A57;
+
     transition: 0.2s;
 }
 
-.MovementButtons #Forward:hover,
-.MovementButtons #Left:hover,
-.MovementButtons #Right:hover,
-.MovementButtons #Backward:hover {
+
+.MovementButtonsLeft img,
+.MovementButtonsRight img {
+    height: 40px;
+    width: auto;
+    aspect-ratio: 1/1;
+}
+
+
+.MovementButtonsLeft #Forward:hover,
+.MovementButtonsRight #Forward:hover,
+.MovementButtonsLeft #Left:hover,
+.MovementButtonsRight #Left:hover,
+.MovementButtonsLeft #Right:hover,
+.MovementButtonsRight #Right:hover,
+.MovementButtonsLeft #Backward:hover,
+.MovementButtonsRight #Backward:hover {
     background-color: #000000;
 }
 
-.MovementButtons #Arrows {
+.MovementButtonsLeft #Arrows,
+.MovementButtonsRight #Arrows {
     transition: 0.2s;
     scale: 3;
     filter: brightness(0) saturate(100%) invert(100%) sepia(100%) saturate(7%) hue-rotate(149deg) brightness(106%) contrast(96%);
 }
 
-.MovementButtons #Forward:hover #Arrows,
-.MovementButtons #Left:hover #Arrows,
-.MovementButtons #Right:hover #Arrows,
-.MovementButtons #Backward:hover #Arrows {
+.MovementButtonsLeft #Forward:hover #Arrows,
+.MovementButtonsRight #Forward:hover #Arrows,
+.MovementButtonsLeft #Left:hover #Arrows,
+.MovementButtonsRight #Left:hover #Arrows,
+.MovementButtonsLeft #Right:hover #Arrows,
+.MovementButtonsRight #Right:hover #Arrows,
+.MovementButtonsLeft #Backward:hover #Arrows,
+.MovementButtonsRight #Backward:hover #Arrows {
     scale: 3.5;
 }
 
