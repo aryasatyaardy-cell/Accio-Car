@@ -14,7 +14,7 @@ body {
 
     padding: 0;
 
-    height: 900px;
+    height: 950px;
     width: 1920px;
 
     overflow: hidden;
@@ -27,7 +27,7 @@ body {
     position: fixed;
     inset: 0;
     width: inherit;
-    height: 900px;
+    height: 950px;
     min-width: 100%;
     min-height: 100%;
     object-fit: cover;
@@ -266,7 +266,7 @@ p {
     justify-content: space-between;
 
     width: 1386.67px;
-    height: 300px;
+    height: 200px;
 }
 
 .FakeConnectionStatus {
@@ -324,11 +324,39 @@ p {
 .FakeConnectionStatus .GamePadIdentifier #GamePadId {
     width: 550px;
 
+    overflow-x: scroll;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+
+    box-sizing: content-box;
+
     font-size: 30px;
     margin-left: 10px;
+}
 
-    overflow: -moz-hidden-unscrollable;
-    background-color: red;
+.FakeConnectionStatus .GamePadIdentifier #GamePadId::-webkit-scrollbar {
+    display: block;
+    height: 5px;
+}
+
+.FakeConnectionStatus .GamePadIdentifier #GamePadId::-webkit-scrollbar-track {
+    background: cyan;
+    border-radius: 999px;
+}
+
+.FakeConnectionStatus .GamePadIdentifier #GamePadId::-webkit-scrollbar-thumb {
+    background: cyan;
+    border-radius: 999px;
+}
+
+.FakeConnectionStatus .GamePadIdentifier #GamePadId::-webkit-scrollbar-thumb:hover {
+    background: red;
+}
+
+.FakeConnectionStatus .GamePadIdentifier #GamePadId:hover {
+    cursor: col-resize;
+    scrollbar-width: thin;
+    -ms-overflow-style: scrollbar;
 }
 
 .FakeConnectionStatus .GamePadIdentifier p {
