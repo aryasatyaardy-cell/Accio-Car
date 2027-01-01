@@ -325,6 +325,10 @@ p {
     width: 550px;
 
     overflow-x: scroll;
+    overflow-y: hidden;
+
+    white-space: nowrap;
+
     scrollbar-width: none;
     -ms-overflow-style: none;
 
