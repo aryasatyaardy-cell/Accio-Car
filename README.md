@@ -33,4 +33,5 @@ Several steps you need before using this website as this website is configurated
 6. Press ```install``` again
 7. Go out of chrome and find ```Accio Controller``` in your application menu
 8. Open it
-9. Make sure you're holding the Retroid horizontally
+9. Zoom out as far as it can go
+10. Make sure you're holding the Retroid horizontally
