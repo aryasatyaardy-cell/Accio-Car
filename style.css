@@ -89,8 +89,6 @@ p {
 
     display: flex;
     flex-direction: row;
-    /* 
-    background-color: cyan; */
 }
 
 .SecCam img,
@@ -266,9 +264,13 @@ p {
 }
 
 .FakeControlPanel .ControlPanel {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
     width: 1386.67px;
     height: 240px;
-    background-color: #1B3A57;
     overflow: visible;
 }
 
@@ -284,13 +286,13 @@ p {
 .FakeConnectionStatus {
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    justify-content: flex-start;
     align-items: center;
 
     /* overflow: hidden; */
 
     width: var(--ConnectionWidth);
-    height: fit-content;
+    height: 240px;
 
     padding: 0;
 
@@ -302,17 +304,6 @@ p {
 
 
     overflow: show;
-}
-
-.FakeConnectionStatus .ButtonPressed {
-    display: flex;
-    flex-direction: row;
-    justify-content: center;
-    align-items: center;
-
-    width: var(--ConnectionWidth);
-    height: fit-content;
-    background-color: cyan;
 }
 
 .FakeConnectionStatus .JsStatus {
@@ -444,7 +435,7 @@ p {
     justify-content: center;
     align-items: center;
 
-    padding-left: 10px;
+    padding-left: 12px;
 
     width: var(--ConnectionWidth);
 
@@ -480,6 +471,17 @@ p {
     margin-left: 10px;
 }
 
+.FakeConnectionStatus .ButtonPressed {
+    display: flex;
+    width: inherit;
+    
+    padding-left: 10px;
+
+}
+
+.FakeConnectionStatus .ButtonPressed p {
+    font-size: 30px;
+}
 
 
 
