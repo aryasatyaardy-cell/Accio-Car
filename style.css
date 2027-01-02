@@ -256,7 +256,7 @@ p {
 
     /* overflow: hidden; */
 
-    height: 250px;
+    height: 240px;
 
     width: inherit;
 
@@ -267,6 +267,9 @@ p {
 
 .FakeControlPanel .ControlPanel {
     width: 1386.67px;
+    height: 240px;
+    background-color: #1B3A57;
+    overflow: visible;
 }
 
 .ControlPanel {
@@ -287,7 +290,7 @@ p {
     /* overflow: hidden; */
 
     width: var(--ConnectionWidth);
-    height: 240px;
+    height: fit-content;
 
     padding: 0;
 
@@ -295,16 +298,12 @@ p {
 
     border: solid 2px whitesmoke;
 
-
-
     border-radius: 5px;
 
-    background-color: red;
 
     overflow: show;
 }
 
-.FakeConnectionStatus .GamePadIdentifier,
 .FakeConnectionStatus .ButtonPressed {
     display: flex;
     flex-direction: row;
@@ -318,23 +317,15 @@ p {
 
 .FakeConnectionStatus .JsStatus {
     display: flex;
-    flex-direction: column;
-    justify-content: center;
+    flex-direction: row;
+    justify-content: space-between;
     align-items: center;
 
     width: var(--ConnectionWidth);
     height: fit-content;
-    background-color: green;
-}
 
-.FakeConnectionStatus .JsStatus {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-evenly;
-    align-items: center;
-
-    width: var(--ConnectionWidth);
-    height: 70px;
+    padding-top: 10px;
+    padding-bottom: 10px;
 }
 
 .FakeConnectionStatus .JsStatus .Connection {
@@ -344,37 +335,44 @@ p {
     align-items: center;
 
     width: fit-content;
-
-
 }
 
-.FakeConnectionStatus .JsStatus .Connection h1,
-.FakeConnectionStatus .JsStatus .Connection h2 {
+.FakeConnectionStatus .JsStatus .Connection #JsUpdateOff {
     font-size: 25px;
 
     margin-top: auto;
     margin-bottom: auto;
-    
+
     --SideMargin: 15px;
     margin-left: var(--SideMargin);
     margin-right: var(--SideMargin);
 
-    padding-left: 5px;
-    padding-right: 5px;
+    padding: 5px;
 
     color: whitesmoke;
+
+    border: solid 2px whitesmoke;
+    border-radius: 5px;
 
     font-weight: 100;
 
     background-color: #9B1B30;
+    border-radius: 7px;
 }
 
-.FakeConnectionStatus .JsStatus .GamePadSound,
-.FakeConnectionStatus .JsStatus .RobotSound {
-    background-color: pink;
-    width: 120px;
+.FakeConnectionStatus .JsStatus #GamePadSound,
+.FakeConnectionStatus .JsStatus #RobotSound {
+    display: flex;
+    flex-direction: row;
 
-    margin-top: auto;
+    padding: 0;
+
+    background-color: var(--FalseColour);
+    padding: 5px;
+
+    border: solid 2px whitesmoke;
+
+    border-radius: 5px;
 }
 
 .FakeConnectionStatus .JsStatus .GamePadSoundTitle,
@@ -385,27 +383,49 @@ p {
     align-items: center;
     justify-content: center;
 
-    padding: auto;
-
-    background-color: #000000;
+    padding: 0;
 }
 
 .FakeConnectionStatus .JsStatus .GamePadSoundTitle p,
 .FakeConnectionStatus .JsStatus .RobotSoundTitle p {
     font-size: 25px;
-    margin: auto;
+    margin: 0;
     text-align: center;
+}
+
+.FakeConnectionStatus .JsStatus .SoundIndicator {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+    margin-right: 10px;
+
+    width: 470px;
+    height: fit-content;
+
+    padding: 0;
 }
 
 .FakeConnectionStatus .JsStatus .GamePadSoundIcon,
 .FakeConnectionStatus .JsStatus .RobotSoundIcon {
     display: flex;
     flex-direction: row;
-    justify-content: space-evenly;
+    justify-content: space-around;
 
-    width: inherit;
+    width: 90px;
 
-    background-color: blue;
+    margin-left: 10px;
+}
+
+.FakeConnectionStatus .JsStatus .GamePadSoundIcon #GamePadSpeaker,
+.FakeConnectionStatus .JsStatus .GamePadSoundIcon #GamePadMic,
+.FakeConnectionStatus .JsStatus .RobotSoundIcon #RobotSpeaker,
+.FakeConnectionStatus .JsStatus .RobotSoundIcon #RobotMic {
+    background-color: var(--FalseColour);
+    border: solid 2px whitesmoke;
+    border-radius: 5px;
+
+    box-sizing: border-box;
 }
 
 .FakeConnectionStatus .JsStatus .GamePadSoundIcon img,
@@ -413,22 +433,40 @@ p {
     width: auto;
     height: 25px;
     aspect-ratio: 1/1;
+
+    object-fit: cover;
 }
 
 
-.GamePadIdentifier {
+.FakeConnectionStatus .GamePadIdentifier {
     display: flex;
     flex-direction: row;
     justify-content: center;
     align-items: center;
 
+    padding-left: 10px;
+
     width: var(--ConnectionWidth);
 
-    background-color: burlywood;
+    overflow: hidden;
+}
+
+.FakeConnectionStatus .GamePadIdentifier #GamePad {
+    width: fit-content;
+    font-size: 30px;
+    font-weight: 400;
+    padding: 0;
 }
 
 .FakeConnectionStatus .GamePadIdentifier #GamePadId {
-    width: 550px;
+    width: fit-content;
+    font-size: 30px;
+    font-weight: 100;
+    padding: 0;
+}
+
+.FakeConnectionStatus .GamePadIdentifier #GamePadId {
+    width: 6767676767676767676767px;
 
     overflow-x: scroll;
     overflow-y: hidden;
@@ -439,21 +477,10 @@ p {
     -ms-overflow-style: none;
 
     box-sizing: content-box;
-
-    font-size: 30px;
     margin-left: 10px;
 }
 
-.FakeConnectionStatus .GamePadIdentifier #GamePadId::-webkit-scrollbar {
-    display: block;
-    height: 5px;
-}
 
-.FakeConnectionStatus .GamePadIdentifier #GamePadId:hover {
-    cursor: col-resize;
-    scrollbar-width: thin;
-    -ms-overflow-style: scrollbar;
-}
 
 
 /* Arrows */
