@@ -1,5 +1,5 @@
 function JsUpdate() {
-  document.getElementById("JsUpdate").innerHTML = "script.js loaded dw dawg";
+  document.getElementById("JsUpdate").innerHTML = "done";
 }
 
 JsUpdate();
@@ -41,7 +41,7 @@ window.addEventListener("gamepadconnected", () => {
 
 
 function GamePadConnected() {
-  document.getElementById("RetroidIndicator").innerHTML = "Connected";
+  document.getElementById("RetroidIndicator").innerHTML = "Retroid";
 
   document.getElementById("RetroidOff").setAttribute("id", "RetroidOn");
 }
@@ -50,16 +50,6 @@ function GamePadIdentification() {
   const GpId = navigator.getGamepads()[0];
   const IdNum = `${GpId.id}`;
   document.getElementById("GamePadId").innerHTML = IdNum;
-}
-
-// GamePad Button
-
-function GamePadAnalogLeft() {
-  const GpId = navigator.getGamepads()[0];
-
-  if (GpId.buttons[0].value > 0) {
-    document.getElementById("ButtonPressed").innerHTML = "A";
-  }
 }
 
 
@@ -236,4 +226,18 @@ BackwardRightButton.addEventListener("pointerup", () => {
 
 function BackwardRightButtonReleased() {
   document.getElementById("BackwardRightPressed").setAttribute("id", "BackwardRight")
+}
+
+
+
+
+
+// GAMEPAD API BUTTONSS
+
+function GamePadAnalogLeft() {
+  const GpId = navigator.getGamepads()[0];
+
+  if (GpId.buttons[0].value > 0) {
+      document.getElementById("RetroidOn").setAttribute("id", "RetroidOff");
+  }
 }

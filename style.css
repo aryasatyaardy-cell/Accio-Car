@@ -7,6 +7,7 @@
 :root {
     --TrueColour: #1B3A57;
     --FalseColour: #9B1B30;
+    --ConnectionWidth: 850px;
 }
 
 body {
@@ -285,8 +286,10 @@ p {
 
     /* overflow: hidden; */
 
-    width: 850px;
+    width: var(--ConnectionWidth);
     height: 240px;
+
+    padding: 0;
 
     background-color: #1c1c1c80;
 
@@ -295,36 +298,133 @@ p {
 
 
     border-radius: 5px;
+
+    background-color: red;
+
+    overflow: show;
 }
 
-
-
-.FakeConnectionStatus .JsStatus,
 .FakeConnectionStatus .GamePadIdentifier,
-.FakeConnectionStatus .ConnectionStatus,
 .FakeConnectionStatus .ButtonPressed {
-    width: 786.67;
-    padding-left: 50px;
-    padding-right: 50px;
-
-}
-
-.FakeConnectionStatus .GamePadIdentifier {
     display: flex;
     flex-direction: row;
-    justify-content: space-between;
-}
-
-.FakeConnectionStatus .GamePadIdentifier #GamePad {
-    display: flex;
     justify-content: center;
-    align-content: center;
+    align-items: center;
+
+    width: var(--ConnectionWidth);
+    height: fit-content;
+    background-color: cyan;
 }
 
-.FakeConnectionStatus .GamePadIdentifier #GamePad {
+.FakeConnectionStatus .JsStatus {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    width: var(--ConnectionWidth);
+    height: fit-content;
+    background-color: green;
+}
+
+.FakeConnectionStatus .JsStatus {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+
+    width: var(--ConnectionWidth);
+    height: 70px;
+}
+
+.FakeConnectionStatus .JsStatus .Connection {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+
     width: fit-content;
 
-    font-size: 30px;
+
+}
+
+.FakeConnectionStatus .JsStatus .Connection h1,
+.FakeConnectionStatus .JsStatus .Connection h2 {
+    font-size: 25px;
+
+    margin-top: auto;
+    margin-bottom: auto;
+    
+    --SideMargin: 15px;
+    margin-left: var(--SideMargin);
+    margin-right: var(--SideMargin);
+
+    padding-left: 5px;
+    padding-right: 5px;
+
+    color: whitesmoke;
+
+    font-weight: 100;
+
+    background-color: #9B1B30;
+}
+
+.FakeConnectionStatus .JsStatus .GamePadSound,
+.FakeConnectionStatus .JsStatus .RobotSound {
+    background-color: pink;
+    width: 120px;
+
+    margin-top: auto;
+}
+
+.FakeConnectionStatus .JsStatus .GamePadSoundTitle,
+.FakeConnectionStatus .JsStatus .RobotSoundTitle {
+    width: inherit;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+
+    padding: auto;
+
+    background-color: #000000;
+}
+
+.FakeConnectionStatus .JsStatus .GamePadSoundTitle p,
+.FakeConnectionStatus .JsStatus .RobotSoundTitle p {
+    font-size: 25px;
+    margin: auto;
+    text-align: center;
+}
+
+.FakeConnectionStatus .JsStatus .GamePadSoundIcon,
+.FakeConnectionStatus .JsStatus .RobotSoundIcon {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+
+    width: inherit;
+
+    background-color: blue;
+}
+
+.FakeConnectionStatus .JsStatus .GamePadSoundIcon img,
+.FakeConnectionStatus .JsStatus .RobotSoundIcon img {
+    width: auto;
+    height: 25px;
+    aspect-ratio: 1/1;
+}
+
+
+.GamePadIdentifier {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+    width: var(--ConnectionWidth);
+
+    background-color: burlywood;
 }
 
 .FakeConnectionStatus .GamePadIdentifier #GamePadId {
@@ -349,76 +449,10 @@ p {
     height: 5px;
 }
 
-.FakeConnectionStatus .GamePadIdentifier #GamePadId::-webkit-scrollbar-track {
-    background: cyan;
-    border-radius: 999px;
-}
-
-.FakeConnectionStatus .GamePadIdentifier #GamePadId::-webkit-scrollbar-thumb {
-    background: cyan;
-    border-radius: 999px;
-}
-
-.FakeConnectionStatus .GamePadIdentifier #GamePadId::-webkit-scrollbar-thumb:hover {
-    background: red;
-}
-
 .FakeConnectionStatus .GamePadIdentifier #GamePadId:hover {
     cursor: col-resize;
     scrollbar-width: thin;
     -ms-overflow-style: scrollbar;
-}
-
-.FakeConnectionStatus .GamePadIdentifier p {
-    text-align: start;
-    margin-left: 0;
-}
-
-.FakeConnectionStatus .JsStatus {
-    display: flex;
-    align-items: center;
-    justify-content: space-evenly;
-}
-
-.FakeConnectionStatus .JsStatus p {
-    font-size: 20px;
-}
-
-#RetroidOff {
-    background-color: var(--FalseColour);
-    color: whitesmoke;
-    border-radius: 2px;
-
-    width: fit-content;
-    height: fit-content;
-
-    padding: 5px;
-    margin: 10px;
-}
-
-#RetroidOn {
-    background-color: var(--TrueColour);
-    color: black;
-    border-radius: 2px;
-    padding: 5px;
-    margin: 10px;
-
-    width: fit-content;
-    height: fit-content;
-}
-
-
-
-.FakeConnectionStatus p {
-    font-size: 50px;
-}
-
-.ConnectionStatus {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
-    width: 600px;
 }
 
 
@@ -456,7 +490,7 @@ p {
     /* overflow: hidden; */
 }
 
-.MovementButtonsLeft  #Blank h1,
+.MovementButtonsLeft #Blank h1,
 .MovementButtonsRight #Blank h1 {
     opacity: 0%;
 }
